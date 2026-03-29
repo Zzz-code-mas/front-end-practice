@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>表格的增删改查</title>
+
+    <style>
+        table{
+            width: 100%;
+            /* 合并单元格 */
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        tr,td{
+            border: 1px solid #ddd;
+            text-align: center;
+            /* 内边距 */
+            padding: 8px;
+        }
+        button{
+            margin-left: 5px;
+        }
+        th{
+            background-color: #ddd;
+        }
+    </style>
+</head>
+<body>
+    <!-- 标题居中 -->
+    <h1 style="text-align: center;">表格的增删改查</h1>
+
+    <!-- 绑定事件a -->
+    <button onclick="addRow()">新增数据</button>
+
+    <table id="table">
+        <tr>
+            <th>姓名</th>
+            <th>联系方式</th>
+            <th>操作</th>
+        </tr>
+        <tr>
+            <td>小张</td>
+            <td>110</td>
+            <td>
+                <!-- 添加事件 -->
+                <button onclick="editRow(this)">编辑</button> <button onclick="deleteRow(this)">删除</button>
+            </td>
+        </tr>
+    </table>
+    <script src="./JS/table.js"></script>
+</body>
+</html>

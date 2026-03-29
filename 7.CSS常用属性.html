@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS常用属性</title>
+    <style>
+        .block{
+            background-color: yellow;
+            width: 200px;
+            height: 50px;
+        }
+        /* 行内元素高度和宽度由内部内容决定，不可被拉长拉宽，不接受width...属性 */
+        .inline{
+            background-color: aqua;
+        }
+        .inline-block{
+            width: 100px;
+            height: 50px
+        }
+        .div-inline{
+            display: inline;
+            background-color: aquamarine;
+        }
+        .span-inline-block{
+            display: inline-block;
+            background-color: blanchedalmond;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="font: bolder 30px 'kaiti">这是一个font复合属性示例</h1>
+    <p style="line-height:40px">这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本这是一段长文本</p>
+
+    <p class="block">这是一个块级元素</p>
+    <span class="inline">这是一段行内元素</span>
+    <img src="touxiang.jpg" alt="" class="inline-block">
+    <img src="touxiang.jpg" alt="" class="inline-block">
+
+    <h2>display</h2>
+    <div class="div-inline">这是一个转化成行内元素的div标签</div>
+    <br>
+    <span class="span-inline-block">这是一个转化为行内块*元素的span标签</span>
+    
+</body>
+</html>

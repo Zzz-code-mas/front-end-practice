@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS 基础语法</title>
+</head>
+<body>
+    <script>
+        var x;
+        let y=10;
+        const PI=3.14;
+        console.log(x,y,PI);
+        let name='小花';
+        console.log(name);
+        let empty_value=null;
+        console.log(empty_value);
+
+        let age =18;
+
+        if(age>=18){
+            console.log('你已经成年了');
+        }else{
+            console.log('未成年');
+        }
+        let time=12;
+        if(time<12){
+            alert('小花上午好');
+        }else if(time==12){
+            alert('小花中午好');
+        }else{
+            alert('下午好');
+        }
+
+        console.log('FOR 循环');
+        
+        for(let i=0;i<10;i++){
+            console.log(i);
+            
+        }
+        console.log('while循环');
+        let count=1;
+        while(count<=10){
+            console.log(count);
+            count++;
+            if(count==2){
+                continue;
+            }
+            if(count==5){
+                break;
+            }
+            
+        }
+        
+
+
+    </script>
+</body>
+</html>

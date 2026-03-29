@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS DOM</title>
+    
+</head>
+<body>
+    
+    <div id="box1">这是一个ID选择器标签</div>
+    <div class="box2">这是一个类选择器标签</div>
+    <div>这是一个普通选择器标签</div>
+
+    <button>点击按钮</button>
+
+    <script>
+        //获取到的 节点 存放在变量element_id中
+        var element_id = document.getElementById('box1');
+        console.log(element_id);
+        
+        var element_class = document.getElementsByClassName('box2')[0];
+        console.log(element_class);
+
+        var element_tag = document.getElementsByTagName('div');
+        console.log(element_tag);
+        
+        //用innerHTML修改可以解析
+        element_id.innerHTML = '<a href="#">跳转链接</a>';
+        //innerText纯文本不会解析
+        element_class.innerText = '<a href="#">跳转链接</a>';
+
+        for (var i = 0; i < element_tag.length; i++) {
+            element_tag[i].style.color ='red';
+            element_tag[i].style.fontSize = '20px'
+        }
+
+        //DOM 属性绑定事件
+        var button_element = document.getElementsByTagName('button')[0];
+        console.log(button_element);
+        
+        button_element.onclick = function(){
+            alert('DOM属性 按键触发');
+        }
+
+        
+    </script>
+</body>
+</html>
